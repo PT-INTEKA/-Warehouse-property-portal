@@ -9,13 +9,13 @@
   --text: #0f172a;
   --text-muted: #475569;
   --border: #e2e8f0;
-  --primary: #d97706;
-  --primary-hover: #b45309;
+  --primary: #b45309;
+  --primary-hover: #92400e;
   --primary-soft: #fef3c7;
   --navy: #0f172a;
   --navy-hover: #1e293b;
-  --wa-green: #16a34a;
-  --wa-green-hover: #15803d;
+  --wa-green: #15803d;
+  --wa-green-hover: #166534;
   --radius-sm: 10px;
   --radius-md: 16px;
   --radius-lg: 20px;
@@ -470,6 +470,8 @@ body.is-lang-switching main {
 /* Sections */
 .section {
   padding: clamp(3rem, 6.5vw, 4.75rem) 0;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 620px;
 }
 
 .section-alt {
@@ -603,7 +605,7 @@ body.is-lang-switching main {
 }
 
 .badge-rent {
-  background: #0284c7;
+  background: #0369a1;
 }
 
 .badge-sell {
