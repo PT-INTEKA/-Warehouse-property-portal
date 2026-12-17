@@ -1,13 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <!-- Ganti https://domain-anda.com dengan domain asli Anda saat deploy -->
+  <!-- Replace https://domain-anda.com with your production domain -->
   <url>
     <loc>https://domain-anda.com/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://domain-anda.com/" />
     <xhtml:link rel="alternate" hreflang="id" href="https://domain-anda.com/?lang=id" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://domain-anda.com/zh/" />
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://domain-anda.com/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domain-anda.com/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://domain-anda.com/?lang=id" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://domain-anda.com/zh/" />
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://domain-anda.com/factory-land/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://domain-anda.com/factory/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://domain-anda.com/warehouse/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://domain-anda.com/shophouse/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://domain-anda.com/housing/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

@@ -1,27 +1,18 @@
 /**
  * =========================================================================
- * KONFIGURASI DATA KLIEN / AGEN PROPERTI
+ * CLIENT CONFIGURATION — PT. TOMBERTO PRIMA SENTOSA (PT. TPS)
  * =========================================================================
- * Ubah data di bawah ini setelah Anda mendapatkan informasi lengkap
- * dari rekan / klien Anda. Semua tombol WhatsApp, nama PT/agen, telepon,
- * dan email di halaman akan otomatis mengikuti konfigurasi ini.
+ * Centralized company & contact configuration used across all pages.
  */
 window.SITE_CONFIG = {
-  // Nama PT atau nama brand agen pemasaran properti
-  brandName: "Prima Industrial Property",
-
-  // Nama agen atau tim pemasaran
-  agentName: "Tim Pemasaran Properti",
-
-  // Nomor WhatsApp format internasional TANPA tanda "+" atau spasi (contoh: 6281234567890)
-  whatsappNumber: "6281200000000",
-
-  // Format tampilan nomor telepon di halaman
-  phoneDisplay: "+62 812-0000-0000",
-
-  // Alamat email bisnis / agen
-  email: "kontak@domain-anda.com",
-
-  // Bahasa awal halaman: "en" atau "id"
+  brandShort: "PT. TPS",
+  brandName: "PT. Tomberto Prima Sentosa",
+  agentName: "Thomas Rudy (Director)",
+  agentSubtitle: "Director • PT. Tomberto Prima Sentosa",
+  whatsappNumber: "628127000868",
+  phoneDisplay: "+62 812 7000 868",
+  email: "rudy25des@gmail.com",
+  address:
+    "Jl. Orchard Boulevard, Ruko Tunas 2, Blk C No. 2, Batam Centre, Batam, Indonesia",
   defaultLang: "en"
 };
