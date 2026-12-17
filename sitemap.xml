@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Ganti https://domain-anda.com dengan domain asli Anda saat deploy -->
+  <url>
+    <loc>https://domain-anda.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domain-anda.com/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://domain-anda.com/?lang=id" />
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>

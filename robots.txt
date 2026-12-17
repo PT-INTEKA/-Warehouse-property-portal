@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Ganti https://domain-anda.com dengan domain asli Anda saat deploy
+Sitemap: https://domain-anda.com/sitemap.xml
