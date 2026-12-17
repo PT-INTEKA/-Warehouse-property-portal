@@ -1,0 +1,10 @@
+# Cloudflare Wrangler local state & cache
+.wrangler/
+
+# Dependencies (if installed locally)
+node_modules/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.log

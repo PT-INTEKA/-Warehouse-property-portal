@@ -240,7 +240,7 @@ h1, h2, h3 {
 }
 
 .brand-text small {
-  font-size: 0.74rem;
+  font-size: 0.78rem;
   color: var(--text-muted);
 }
 
@@ -316,9 +316,9 @@ h1, h2, h3 {
   border: none;
   background: transparent;
   color: var(--text-muted);
-  font-size: 0.74rem;
+  font-size: 0.78rem;
   font-weight: 700;
-  padding: 0.3rem 0.65rem;
+  padding: 0.32rem 0.68rem;
   border-radius: 999px;
   cursor: pointer;
   transition: color 0.25s ease;
@@ -559,9 +559,9 @@ body.is-lang-switching main {
   position: absolute;
   top: 0.8rem;
   left: 0.8rem;
-  font-size: 0.72rem;
+  font-size: 0.78rem;
   font-weight: 700;
-  padding: 0.3rem 0.7rem;
+  padding: 0.3rem 0.72rem;
   border-radius: 999px;
   color: #ffffff;
 }
@@ -690,7 +690,7 @@ body.is-lang-switching main {
 
 .channel-info small {
   display: block;
-  font-size: 0.76rem;
+  font-size: 0.78rem;
   color: var(--text-muted);
 }
 

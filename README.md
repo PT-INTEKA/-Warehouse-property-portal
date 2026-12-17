@@ -25,6 +25,9 @@ warehouse-property-portal/
 ├── styles.css                  # Responsive styles, animations & visual effects
 ├── config.js                   # Centralized client branding & contact configuration
 ├── script.js                   # Bilingual toggle, WhatsApp/Email inquiry & interactions
+├── wrangler.jsonc              # Cloudflare Workers / Wrangler local dev & routing config
+├── .assetsignore               # Excludes internal/config files from public static assets
+├── .gitignore                  # Git ignore rules (.wrangler/, node_modules/, etc.)
 ├── robots.txt                  # Search engine crawler rules
 ├── sitemap.xml                 # XML sitemap with bilingual hreflang links
 ├── README.md                   # Project documentation
@@ -61,10 +64,26 @@ warehouse-property-portal/
 
 ---
 
-## Local Preview & Deployment
+## Local Simulation (Cloudflare Wrangler) & Deployment
 
-- **Local preview:** Open `index.html` directly in any modern browser (no build tools or dependencies required).
-- **Deploy:** Upload the repository directly to **Vercel**, **Netlify**, **Cloudflare Pages**, **GitHub Pages**, or standard cPanel hosting.
+Simulate Cloudflare routing locally without deploying:
+
+- **Cloudflare Pages simulation** (runs at `http://localhost:8788`):
+  ```bash
+  npx wrangler pages dev .
+  ```
+- **Cloudflare Workers Static Assets simulation** (runs at `http://localhost:8787`):
+  ```bash
+  npx wrangler dev
+  ```
+
+### Routing Verification
+- Existing files (`/styles.css`, `/script.js`, `/assets/images/*`, `/robots.txt`, `/sitemap.xml`) are served normally.
+- Any unknown or nested path (e.g., `/warehouse`, `/rent/gudang`, `/unknown-page`) automatically falls back to `index.html` with HTTP `200` instead of `404` (handled natively by Cloudflare Pages SPA mode when no `404.html` is present, and via `not_found_handling: "single-page-application"` in `wrangler.jsonc` for Workers Static Assets).
+- Internal files (`wrangler.jsonc`, `README.md`, `.git`, `.wrangler`) are excluded from public serving via `.assetsignore`.
+
+### Deploy
+Connect this repository directly to **Cloudflare Pages** or deploy via `npx wrangler deploy`.
 
 ---
 

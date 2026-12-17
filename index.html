@@ -73,15 +73,33 @@
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Cpath d='M12 30L32 14L52 30V50H38V36H26V50H12V30Z' fill='%23f59e0b'/%3E%3C/svg%3E"
     />
 
-    <!-- Open-Source Fonts (SIL OFL) -->
+    <!-- Preload Hero LCP Image (Responsive Mobile/Desktop) -->
+    <link
+      rel="preload"
+      as="image"
+      href="/assets/images/hero-warehouse.jpg"
+      imagesrcset="/assets/images/hero-warehouse-sm.jpg 640w, /assets/images/hero-warehouse.jpg 1100w"
+      imagesizes="(max-width: 1024px) 94vw, 520px"
+      fetchpriority="high"
+    />
+
+    <!-- Non-Render-Blocking Open-Source Fonts (SIL OFL) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
       rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      media="print"
+      onload="this.media='all'"
     />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      />
+    </noscript>
 
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="/styles.css" />
 
     <!-- Structured Data (JSON-LD) for Google SEO -->
     <script type="application/ld+json">
@@ -191,10 +209,10 @@
     </header>
 
     <main>
-      <!-- Hero Section: Direct, Clear, Focused -->
+      <!-- Hero Section: Direct, Clear, Focused (No opacity:0 reveal on LCP!) -->
       <section class="hero">
         <div class="container hero-grid">
-          <div class="hero-content reveal">
+          <div class="hero-content">
             <span class="eyebrow" data-i18n="heroEyebrow">
               <span class="dot" aria-hidden="true"></span>
               Independent Property Marketing Agent • Rent &amp; Sale
@@ -212,7 +230,7 @@
 
             <div class="hero-actions">
               <a
-                href="#"
+                href="https://wa.me/6281200000000"
                 class="btn btn-primary btn-lg"
                 data-wa-link
                 data-wa-topic="Warehouse / Property Inquiry"
@@ -246,13 +264,16 @@
             </div>
           </div>
 
-          <div class="hero-media reveal">
+          <div class="hero-media">
             <img
-              src="assets/images/hero-warehouse.jpg"
+              src="/assets/images/hero-warehouse.jpg"
+              srcset="/assets/images/hero-warehouse-sm.jpg 640w, /assets/images/hero-warehouse.jpg 1100w"
+              sizes="(max-width: 1024px) 94vw, 520px"
               alt="Modern industrial logistics warehouse for rent and sale"
-              width="1280"
-              height="720"
+              width="1100"
+              height="619"
               fetchpriority="high"
+              decoding="async"
             />
           </div>
         </div>
@@ -275,11 +296,12 @@
             <article class="offer-card reveal">
               <div class="offer-media">
                 <img
-                  src="assets/images/hero-warehouse.jpg"
+                  src="/assets/images/hero-warehouse-sm.jpg"
                   alt="Logistics warehouse for rent with container access"
                   loading="lazy"
-                  width="800"
-                  height="450"
+                  decoding="async"
+                  width="640"
+                  height="360"
                 />
                 <span class="badge badge-rent" data-i18n="badgeRent">Rent</span>
               </div>
@@ -290,10 +312,11 @@
                   access, loading docks, and flexible lease terms.
                 </p>
                 <a
-                  href="#"
+                  href="https://wa.me/6281200000000"
                   class="card-link"
                   data-wa-link
                   data-wa-topic="Warehouse for Rent"
+                  aria-label="Inquire availability for Warehouse for Rent via WhatsApp"
                   data-i18n="inquireLink"
                   >Inquire availability &rarr;</a
                 >
@@ -304,9 +327,10 @@
             <article class="offer-card reveal">
               <div class="offer-media">
                 <img
-                  src="assets/images/warehouse-interior.jpg"
+                  src="/assets/images/warehouse-interior.jpg"
                   alt="Spacious industrial warehouse interior for sale"
                   loading="lazy"
+                  decoding="async"
                   width="800"
                   height="450"
                 />
@@ -319,10 +343,11 @@
                   expansion or investment with clear documentation.
                 </p>
                 <a
-                  href="#"
+                  href="https://wa.me/6281200000000"
                   class="card-link"
                   data-wa-link
                   data-wa-topic="Warehouse for Sale"
+                  aria-label="Inquire availability for Warehouse for Sale via WhatsApp"
                   data-i18n="inquireLink"
                   >Inquire availability &rarr;</a
                 >
@@ -333,9 +358,10 @@
             <article class="offer-card reveal">
               <div class="offer-media">
                 <img
-                  src="assets/images/commercial-estate.jpg"
+                  src="/assets/images/commercial-estate.jpg"
                   alt="Industrial park, factory, and commercial buildings"
                   loading="lazy"
+                  decoding="async"
                   width="800"
                   height="450"
                 />
@@ -352,10 +378,11 @@
                   facilities, shophouses, and custom property requests.
                 </p>
                 <a
-                  href="#"
+                  href="https://wa.me/6281200000000"
                   class="card-link"
                   data-wa-link
                   data-wa-topic="Factory / Industrial Land / Commercial Property"
+                  aria-label="Inquire availability for Factory, Industrial Land and Commercial Property via WhatsApp"
                   data-i18n="inquireLink"
                   >Inquire availability &rarr;</a
                 >
@@ -402,7 +429,7 @@
                 </div>
                 <div class="channel-btns">
                   <a
-                    href="#"
+                    href="https://wa.me/6281200000000"
                     class="btn btn-primary btn-sm"
                     data-wa-link
                     data-wa-topic="Property Consultation"
@@ -591,7 +618,7 @@
 
     <!-- Floating WhatsApp Button -->
     <a
-      href="#"
+      href="https://wa.me/6281200000000"
       class="wa-float"
       data-wa-link
       data-wa-topic="Hello, I would like to inquire about available warehouses / properties."
@@ -609,7 +636,7 @@
     <!-- Toast Feedback -->
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-    <script src="config.js"></script>
-    <script src="script.js" defer></script>
+    <script src="/config.js" defer></script>
+    <script src="/script.js" defer></script>
   </body>
 </html>
